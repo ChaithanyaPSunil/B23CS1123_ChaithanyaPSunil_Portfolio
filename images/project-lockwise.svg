@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="lockTitle">
+  <title id="lockTitle">LockWise smart door lock illustration</title>
+  <rect width="400" height="240" fill="#0E1B2A"/>
+  <g stroke="#28425E" stroke-width="1">
+    <line x1="0" y1="60" x2="400" y2="60"/>
+    <line x1="0" y1="120" x2="400" y2="120"/>
+    <line x1="0" y1="180" x2="400" y2="180"/>
+    <line x1="100" y1="0" x2="100" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="240"/>
+    <line x1="300" y1="0" x2="300" y2="240"/>
+  </g>
+  <!-- circuit lines to lock -->
+  <g stroke="#4FA9A2" stroke-width="2" fill="none" opacity="0.9">
+    <path d="M40 60 h60 v30"/>
+    <path d="M360 60 h-60 v30"/>
+    <path d="M40 180 h60 v-30"/>
+    <path d="M360 180 h-60 v-30"/>
+  </g>
+  <g fill="#4FA9A2">
+    <circle cx="40" cy="60" r="4"/>
+    <circle cx="360" cy="60" r="4"/>
+    <circle cx="40" cy="180" r="4"/>
+    <circle cx="360" cy="180" r="4"/>
+  </g>
+  <!-- padlock body -->
+  <rect x="150" y="120" width="100" height="80" rx="10" fill="#E7A93C"/>
+  <path d="M170 120 v-25 a30 30 0 0 1 60 0 v25" fill="none" stroke="#EEF1F6" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="200" cy="155" r="10" fill="#0E1B2A"/>
+  <rect x="195" y="155" width="10" height="20" fill="#0E1B2A"/>
+</svg>

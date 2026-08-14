@@ -1,0 +1,28 @@
+<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="kgTitle">
+  <title id="kgTitle">Knowledge graph illustration</title>
+  <rect width="400" height="240" fill="#0E1B2A"/>
+  <g stroke="#28425E" stroke-width="1">
+    <line x1="0" y1="60" x2="400" y2="60"/>
+    <line x1="0" y1="120" x2="400" y2="120"/>
+    <line x1="0" y1="180" x2="400" y2="180"/>
+    <line x1="100" y1="0" x2="100" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="240"/>
+    <line x1="300" y1="0" x2="300" y2="240"/>
+  </g>
+  <g stroke="#4FA9A2" stroke-width="2" opacity="0.9">
+    <line x1="90" y1="80" x2="200" y2="120"/>
+    <line x1="310" y1="70" x2="200" y2="120"/>
+    <line x1="200" y1="120" x2="120" y2="180"/>
+    <line x1="200" y1="120" x2="290" y2="185"/>
+    <line x1="90" y1="80" x2="120" y2="180"/>
+    <line x1="310" y1="70" x2="290" y2="185"/>
+  </g>
+  <g fill="#E7A93C">
+    <circle cx="90" cy="80" r="9"/>
+    <circle cx="310" cy="70" r="9"/>
+    <circle cx="120" cy="180" r="9"/>
+    <circle cx="290" cy="185" r="9"/>
+  </g>
+  <circle cx="200" cy="120" r="14" fill="#F4B942"/>
+  <circle cx="200" cy="120" r="14" fill="none" stroke="#EEF1F6" stroke-width="2"/>
+</svg>
